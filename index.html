@@ -215,22 +215,38 @@
             <h2>The short answers.</h2>
           </header>
           <div class="faq">
-            <details>
-              <summary>Is the free plan actually free?</summary>
-              <p>Yes. 10 GB a month, no card, no countdown. When it runs out you drop to a slower speed until the month resets — the tunnel never closes.</p>
-            </details>
-            <details>
-              <summary>Do you keep logs?</summary>
-              <p>No connection logs, no traffic logs, no DNS logs. We keep an email address and a billing reference. The yearly audit report is published in full.</p>
-            </details>
-            <details>
-              <summary>Will it slow my connection?</summary>
-              <p>WireGuard adds single-digit milliseconds on a nearby city. On a 100 Mbit line most people measure the same speed through the tunnel as without it.</p>
-            </details>
-            <details>
-              <summary>Can I use it on my router?</summary>
-              <p>Yes. We generate a config file for common routers, and the whole house connects through one tunnel without an app on each device.</p>
-            </details>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-1">
+                Is the free plan actually free?<span aria-hidden="true"></span>
+              </button>
+              <div class="faq-a" id="faq-1" hidden>
+                <p>Yes. 10 GB a month, no card, no countdown. When it runs out you drop to a slower speed until the month resets — the tunnel never closes.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-2">
+                Do you keep logs?<span aria-hidden="true"></span>
+              </button>
+              <div class="faq-a" id="faq-2" hidden>
+                <p>No connection logs, no traffic logs, no DNS logs. We keep an email address and a billing reference. The yearly audit report is published in full.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-3">
+                Will it slow my connection?<span aria-hidden="true"></span>
+              </button>
+              <div class="faq-a" id="faq-3" hidden>
+                <p>WireGuard adds single-digit milliseconds on a nearby city. On a 100 Mbit line most people measure the same speed through the tunnel as without it.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-4">
+                Can I use it on my router?<span aria-hidden="true"></span>
+              </button>
+              <div class="faq-a" id="faq-4" hidden>
+                <p>Yes. We generate a config file for common routers, and the whole house connects through one tunnel without an app on each device.</p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
