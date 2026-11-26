@@ -1,25 +1,32 @@
 const nav = document.getElementById("nav");
 const menuBtn = document.getElementById("menuBtn");
-const mobileMenu = document.getElementById("mobileMenu");
+const primaryNav = document.getElementById("primaryNav");
 
 const onScroll = () => {
   nav.classList.toggle("is-scrolled", window.scrollY > 8);
 };
 
+const setMenu = (open) => {
+  menuBtn.setAttribute("aria-expanded", String(open));
+  menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  nav.classList.toggle("is-open", open);
+};
+
 onScroll();
 window.addEventListener("scroll", onScroll, { passive: true });
 
-if (menuBtn && mobileMenu) {
-  menuBtn.addEventListener("click", () => {
-    const open = menuBtn.getAttribute("aria-expanded") === "true";
-    menuBtn.setAttribute("aria-expanded", String(!open));
-    mobileMenu.hidden = open;
-  });
+menuBtn.addEventListener("click", () => {
+  setMenu(menuBtn.getAttribute("aria-expanded") !== "true");
+});
 
-  mobileMenu.addEventListener("click", (event) => {
-    if (event.target.closest("a")) {
-      menuBtn.setAttribute("aria-expanded", "false");
-      mobileMenu.hidden = true;
-    }
-  });
-}
+primaryNav.addEventListener("click", (event) => {
+  if (event.target.closest("a")) setMenu(false);
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") setMenu(false);
+});
+
+window.matchMedia("(min-width: 901px)").addEventListener("change", (event) => {
+  if (event.matches) setMenu(false);
+});
