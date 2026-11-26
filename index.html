@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Midnight — The internet, without the audience</title>
+    <meta
+      name="description"
+      content="One tap opens an encrypted tunnel through 94 cities. No logs, no profiles, no interruptions — on every device you own. Free 10 GB, no card."
+    />
+    <meta name="theme-color" content="#0B0F14" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav" id="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top" aria-label="Midnight home">
+          <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".45"/>
+            <circle cx="12" cy="12" r="4.6" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <circle cx="12" cy="12" r="1.6" fill="currentColor"/>
+          </svg>
+          <span>Midnight</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#network">Network</a>
+          <a href="#security">Security</a>
+          <a href="#pricing">Pricing</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="btn btn-ghost" href="#pricing">Sign in</a>
+          <a class="btn btn-primary btn-sm" href="#download">Get Midnight</a>
+          <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-menu" id="mobileMenu" hidden>
+        <a href="#network">Network</a>
+        <a href="#security">Security</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#download">Get Midnight</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="wrap hero-inner">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Encrypted by default</p>
+          <h1>The internet,<br /><em>without the audience.</em></h1>
+          <p class="lede">
+            One tap opens an encrypted tunnel through 94 cities. No logs, no profiles, no
+            interruptions — on every device you own.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#download">Start free — 10 GB</a>
+            <a class="btn btn-quiet" href="#network">See the network<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <p class="fineprint">No card. 10 GB a month. Works on iOS, Android, macOS, Windows, Linux and routers.</p>
+        </div>
+
+        <div class="tunnel" aria-hidden="true">
+          <div class="ring r1"></div>
+          <div class="ring r2"></div>
+          <div class="ring r3"></div>
+          <div class="ring r4"></div>
+          <div class="ring r5"></div>
+          <div class="ring r6"></div>
+        </div>
+      </section>
+
+      <section class="proof" aria-label="What you get">
+        <div class="wrap proof-grid">
+          <div class="proof-item">
+            <p class="proof-num">94</p>
+            <p class="proof-label">WireGuard tunnels, from Reykjavík to Singapore</p>
+          </div>
+          <div class="proof-item">
+            <p class="proof-num">0</p>
+            <p class="proof-label">Logs kept, verified by an independent audit each year</p>
+          </div>
+          <div class="proof-item">
+            <p class="proof-num">1</p>
+            <p class="proof-label">Tap to connect — on your phone, laptop and router</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="network">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">The network</p>
+            <h2>Close enough to forget it's there.</h2>
+            <p class="section-lede">
+              Traffic enters the nearest city and leaves from an address that belongs to
+              nobody you know. Latency you'd have to measure to notice.
+            </p>
+          </header>
+
+          <div class="network-grid">
+            <div class="cities" role="table" aria-label="Sample exit nodes and measured latency">
+              <div class="city-row city-head" role="row">
+                <span role="columnheader">City</span>
+                <span role="columnheader">Protocol</span>
+                <span role="columnheader">Latency</span>
+              </div>
+              <div class="city-row" role="row"><span role="cell">Amsterdam</span><span role="cell">WireGuard</span><span role="cell" class="ms">9 ms</span></div>
+              <div class="city-row" role="row"><span role="cell">Frankfurt</span><span role="cell">WireGuard</span><span role="cell" class="ms">14 ms</span></div>
+              <div class="city-row" role="row"><span role="cell">New York</span><span role="cell">WireGuard</span><span role="cell" class="ms">21 ms</span></div>
+              <div class="city-row" role="row"><span role="cell">Singapore</span><span role="cell">WireGuard</span><span role="cell" class="ms">38 ms</span></div>
+              <div class="city-row" role="row"><span role="cell">Tokyo</span><span role="cell">WireGuard</span><span role="cell" class="ms">44 ms</span></div>
+              <div class="city-row" role="row"><span role="cell">São Paulo</span><span role="cell">WireGuard</span><span role="cell" class="ms">52 ms</span></div>
+              <p class="cities-foot">Plus 88 more. Latency measured from London, November 2026.</p>
+            </div>
+
+            <aside class="panel">
+              <p class="panel-label">Live exit</p>
+              <p class="panel-value">185.199.108.53</p>
+              <dl class="panel-list">
+                <div><dt>City</dt><dd>Amsterdam</dd></div>
+                <div><dt>Protocol</dt><dd>WireGuard</dd></div>
+                <div><dt>Handshake</dt><dd>8 ms</dd></div>
+                <div><dt>Kill switch</dt><dd><span class="ok">On</span></dd></div>
+              </dl>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="security">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">Privacy, stated plainly</p>
+            <h2>We can't hand over what we never keep.</h2>
+          </header>
+          <div class="cards">
+            <article class="card">
+              <h3>No logs, ever</h3>
+              <p>No connection logs, no timestamps, no DNS queries. A third-party auditor checks that claim every year and publishes the report.</p>
+            </article>
+            <article class="card">
+              <h3>WireGuard under the hood</h3>
+              <p>Modern, small and fast. Handshakes finish in milliseconds, which is why reconnecting costs you nothing.</p>
+            </article>
+            <article class="card">
+              <h3>Kill switch you can see</h3>
+              <p>If the tunnel drops, traffic stops. The app shows the state plainly instead of deciding quietly in the background.</p>
+            </article>
+            <article class="card">
+              <h3>Pays without a card</h3>
+              <p>Start free with an email. Upgrade with card, PayPal or cash. Cancel in two clicks and your account closes the same day.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="pricing">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">Pricing</p>
+            <h2>Free to start. Cheap to stay.</h2>
+          </header>
+          <div class="plans">
+            <article class="plan">
+              <h3>Free</h3>
+              <p class="price"><span>$0</span></p>
+              <p class="plan-note">10 GB a month, 12 cities, one device.</p>
+              <ul>
+                <li>No card, no trial timer</li>
+                <li>WireGuard and OpenVPN</li>
+                <li>Kill switch included</li>
+              </ul>
+              <a class="btn btn-ghost btn-block" href="#download">Start free</a>
+            </article>
+            <article class="plan plan-featured">
+              <p class="plan-flag">Most chosen</p>
+              <h3>Monthly</h3>
+              <p class="price"><span>$4</span><small>/month</small></p>
+              <p class="plan-note">Unlimited data, all 94 cities, ten devices.</p>
+              <ul>
+                <li>Everything in Free</li>
+                <li>Split tunnelling per app</li>
+                <li>Router config for the whole house</li>
+              </ul>
+              <a class="btn btn-primary btn-block" href="#download">Choose monthly</a>
+            </article>
+            <article class="plan">
+              <h3>Yearly</h3>
+              <p class="price"><span>$36</span><small>/year</small></p>
+              <p class="plan-note">Two months free, one invoice.</p>
+              <ul>
+                <li>Everything in Monthly</li>
+                <li>Priority support from a person</li>
+                <li>Early access to new cities</li>
+              </ul>
+              <a class="btn btn-ghost btn-block" href="#download">Choose yearly</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="download">
+        <div class="wrap cta">
+          <h2>Quiet from the first tap.</h2>
+          <p class="section-lede">Install, sign in with an email, connect. Under a minute on any device.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#download">Start free — 10 GB</a>
+            <a class="btn btn-quiet" href="#pricing">Compare plans</a>
+          </div>
+          <p class="fineprint">iOS · Android · macOS · Windows · Linux · Routers</p>
+        </div>
+      </section>
+
+      <section class="section faq-section">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">Questions</p>
+            <h2>The short answers.</h2>
+          </header>
+          <div class="faq">
+            <details>
+              <summary>Is the free plan actually free?</summary>
+              <p>Yes. 10 GB a month, no card, no countdown. When it runs out you drop to a slower speed until the month resets — the tunnel never closes.</p>
+            </details>
+            <details>
+              <summary>Do you keep logs?</summary>
+              <p>No connection logs, no traffic logs, no DNS logs. We keep an email address and a billing reference. The yearly audit report is published in full.</p>
+            </details>
+            <details>
+              <summary>Will it slow my connection?</summary>
+              <p>WireGuard adds single-digit milliseconds on a nearby city. On a 100 Mbit line most people measure the same speed through the tunnel as without it.</p>
+            </details>
+            <details>
+              <summary>Can I use it on my router?</summary>
+              <p>Yes. We generate a config file for common routers, and the whole house connects through one tunnel without an app on each device.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="#top">
+            <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".45"/>
+              <circle cx="12" cy="12" r="4.6" fill="none" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="12" cy="12" r="1.6" fill="currentColor"/>
+            </svg>
+            <span>Midnight</span>
+          </a>
+          <p>An encrypted tunnel, one tap away.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="#network">Network</a>
+          <a href="#security">Security</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#download">Download</a>
+        </nav>
+      </div>
+      <div class="wrap footer-legal">
+        <p>© 2026 Midnight. A demo page — no service is sold here.</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
