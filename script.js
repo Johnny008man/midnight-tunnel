@@ -30,3 +30,11 @@ document.addEventListener("keydown", (event) => {
 window.matchMedia("(min-width: 901px)").addEventListener("change", (event) => {
   if (event.matches) setMenu(false);
 });
+
+document.querySelectorAll(".faq-q").forEach((question) => {
+  question.addEventListener("click", () => {
+    const open = question.getAttribute("aria-expanded") === "true";
+    question.setAttribute("aria-expanded", String(!open));
+    document.getElementById(question.getAttribute("aria-controls")).hidden = open;
+  });
+});
