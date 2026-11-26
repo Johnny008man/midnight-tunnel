@@ -21,7 +21,7 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
   scroll-padding-top: 84px;
 }
 
@@ -698,43 +698,55 @@ h2 {
   max-width: 780px;
 }
 
-.faq details {
+.faq-item {
   border-bottom: 1px solid var(--line);
-  padding: 20px 0;
 }
 
-.faq summary {
+.faq-q {
+  width: 100%;
   cursor: pointer;
-  list-style: none;
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 20px;
+  padding: 20px 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  font-family: inherit;
   font-size: 17px;
   font-weight: 500;
   color: var(--heading);
 }
 
-.faq summary::-webkit-details-marker {
-  display: none;
+.faq-q:hover {
+  color: var(--accent);
 }
 
-.faq summary::after {
+.faq-q span::after {
   content: "+";
   color: var(--accent);
   font-size: 20px;
   line-height: 1;
+  display: block;
   transition: transform 0.2s ease;
 }
 
-.faq details[open] summary::after {
+.faq-q[aria-expanded="true"] span::after {
   transform: rotate(45deg);
 }
 
-.faq details p {
+.faq-a {
+  padding-bottom: 20px;
+}
+
+.faq-a[hidden] {
+  display: none;
+}
+
+.faq-a p {
   color: var(--muted);
   font-size: 15.5px;
-  margin-top: 12px;
   max-width: 62ch;
 }
 
